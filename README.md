@@ -6,6 +6,10 @@
 
 Website: **https://scribepair.net** · Download: [latest release](../../releases/latest)
 
+[![ScribePair: the whole app in 100 seconds (YouTube)](https://scribepair.net/assets/video-en.jpg)](https://youtu.be/1MTIPZezxfs)
+
+*The whole app in 100 seconds: [watch on YouTube](https://youtu.be/1MTIPZezxfs).*
+
 <p>
 <img src="screenshots/1-today.jpg" width="160" alt="Today: the day's briefing">
 <img src="screenshots/2-call.jpg" width="160" alt="A call: what was agreed">
