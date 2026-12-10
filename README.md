@@ -1,8 +1,10 @@
-# CallPair
+# ScribePair
 
-**An AI call secretary for Android.** CallPair records your calls, writes them down, and pulls out what was agreed: tasks, meetings, purchases, amounts. Every item links to the minute of the call where it was said, so one tap plays it back.
+**An AI call secretary for Android.** ScribePair records your calls, writes them down, and pulls out what was agreed: tasks, meetings, purchases, amounts. Every item links to the minute of the call where it was said, so one tap plays it back.
 
-Website: **https://callpair.net** · Download: [latest release](../../releases/latest)
+*Formerly **CallPair**: the same app, renamed in December 2026.*
+
+Website: **https://scribepair.net** · Download: [latest release](../../releases/latest)
 
 <p>
 <img src="screenshots/1-today.jpg" width="160" alt="Today: the day's briefing">
@@ -23,11 +25,12 @@ Website: **https://callpair.net** · Download: [latest release](../../releases/l
 - **AI answering machine**: answers on your own number, without call forwarding, by your instructions; it says it is an assistant and that the call is recorded. You can take the call over with one tap.
 - **Voice messages** from messengers and voice recorder files can be transcribed too.
 - **Your own AI keys** if you like: OpenAI, Gemini, Claude, Groq or any OpenAI-compatible service, chosen per job.
-- 11 languages, light and dark themes.
+- Every recording can also go to a folder on the phone, sorted by year and month, with its transcript beside it.
+- 11 languages; light, dark and Glass looks.
 
 ## How it records
 
-Android doesn't give ordinary apps the other person's voice. CallPair connects to the phone once through **Wireless debugging** (pairing by a six-digit code, right on the phone) and starts its own recording service with shell rights. **No root, no Shizuku.** On phones without Wireless debugging (some Huawei), recording is started from a computer over USB with one button on [callpair.net/usb](https://callpair.net/usb). If your phone records calls itself (Samsung, Xiaomi with the stock dialer), CallPair can simply take its recordings.
+Android doesn't give ordinary apps the other person's voice. ScribePair connects to the phone once through **Wireless debugging** (pairing by a six-digit code, right on the phone) and starts its own recording service with shell rights. **No root, no Shizuku.** On phones without Wireless debugging (some Huawei), recording is started from a computer over USB with one button on [scribepair.net/usb](https://scribepair.net/usb). If your phone records calls itself (Samsung, Xiaomi with the stock dialer), ScribePair can simply take its recordings.
 
 The app walks you through setup step by step; it takes a couple of minutes.
 
@@ -37,7 +40,7 @@ Free with no limits: recording, playback and search, and Russian transcription o
 
 ## Your data
 
-Recordings, transcripts and summaries stay on your phone. For cloud transcription the audio goes through our server in Germany to the speech service and is deleted right away; for summaries the AI gets the call's text with the contact's name, without the phone number. Both can be turned off. With your own key, requests go from the phone straight to the service you chose. Details: [privacy policy](https://callpair.net/privacy/).
+Recordings, transcripts and summaries stay on your phone. For cloud transcription the audio goes through our server in Germany to the speech service and is deleted right away; for summaries the AI gets the call's text with the contact's name, without the phone number. Both can be turned off. With your own key, requests go from the phone straight to the service you chose. Details: [privacy policy](https://scribepair.net/privacy/).
 
 Record only your own calls on your own phone. In some countries you need the other person's consent; telling them is up to you.
 
@@ -49,7 +52,7 @@ Record only your own calls on your own phone. In some countries you need the oth
 
 ## Download and updates
 
-Get the APK from the [latest release](../../releases/latest) or from [callpair.net](https://callpair.net). After installing, the app updates itself.
+Get the APK from the [latest release](../../releases/latest) or from [scribepair.net](https://scribepair.net). After installing, the app updates itself.
 
 SHA-256 of the signing certificate:
 `38504c58b8fbbd1d349aff67187a9e60385fc38f1a937619c88bca6b91fca686`
